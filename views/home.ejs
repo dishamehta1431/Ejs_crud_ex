@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+
+    <ul style="list-style: none;">
+        <% empList.forEach((e) => {%>
+
+            <li><%=e.id%>-<%-e.name%> <a href="/edit/<%=e.id%>">edit</a> <a href="/delete/<%=e.id%>">delete</a></li>
+            
+        <%})%>
+    </ul>
+
+    <a href="/add">Add Emp List</a>
+
+    
+</body>
+</html>
